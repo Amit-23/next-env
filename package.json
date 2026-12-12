@@ -1,5 +1,5 @@
 {
-  "name": "react-components-starter",
+  "name": "@strollby/next-env",
   "type": "module",
   "version": "0.0.0",
   "description": "A starter for creating a React component library.",
@@ -12,6 +12,9 @@
   },
   "bugs": {
     "url": "https://github.com/author/library/issues"
+  },
+  "bin": {
+    "next-env": "./dist/cli.js"
   },
   "exports": {
     ".": "./dist/index.js",
