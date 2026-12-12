@@ -4,7 +4,7 @@ export default defineConfig({
   platform: 'neutral',
   entry: ['src/index.ts', 'src/cli.ts'],
   deps: {
-    neverBundle: ['node:util'],
+    neverBundle: [/^node:/],
   },
   dts: true,
   exports: {

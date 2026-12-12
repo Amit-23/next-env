@@ -118,3 +118,5 @@ export const v = {
   url,
   enum: enumSchema,
 }
+
+export const z = v
