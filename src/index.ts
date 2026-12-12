@@ -1,4 +1,10 @@
 export { MyButton } from './MyButton'
+export { RuntimeEnvScript, type RuntimeEnvScriptProps } from './RuntimeEnvScript'
+export {
+  getRuntimeEnvScript,
+  getRuntimePublicEnv,
+  RUNTIME_PUBLIC_PREFIX,
+} from './runtime-env'
 export {
   createEnv,
   getEnvOptions,

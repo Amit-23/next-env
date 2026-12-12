@@ -36,6 +36,7 @@
     "prepublishOnly": "pnpm run build"
   },
   "peerDependencies": {
+    "next": ">=15.0.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },
@@ -47,6 +48,7 @@
     "@vitejs/plugin-react": "^6.1.2",
     "@vitest/browser-playwright": "^5.0.5",
     "bumpp": "^12.3.0",
+    "next": "^16.5.1",
     "tsdown": "^0.23.1",
     "typescript": "^7.0.2",
     "vite": "^8.3.4",
